@@ -1,6 +1,6 @@
 package solid.d.mas_ejemplos.exportacion_reportes_ventas.bien;
 
-public class Main {
+public class main {
     public static void main(String[] args) {
 
         // El área contable pide PDF

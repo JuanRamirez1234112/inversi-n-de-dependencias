@@ -1,6 +1,6 @@
 package solid.d.mas_ejemplos.exportacion_reportes_ventas.mal;
 
-public class Main {
+public class main {
     public static void main(String[] args) {
         GeneradorReporte reporte = new GeneradorReporte();
         reporte.generarReporteVentas("2026-05");

@@ -1,6 +1,6 @@
 package solid.d.mas_ejemplos.notificaciones_pedidos.mal;
 
-public class Main {
+public class main {
     public static void main(String[] args) {
         Pedido pedido = new Pedido("P-001", "cliente@correo.com");
         pedido.confirmar();
