@@ -1,4 +1,4 @@
-package solid.d.mas_ejemplos.exportacion_reportes_ventas.bien;
+package exportacion_reportes_ventas.bien;
 
 // ✅ No sabe ni le importa el formato de exportación
 public class GeneradorReporte {
