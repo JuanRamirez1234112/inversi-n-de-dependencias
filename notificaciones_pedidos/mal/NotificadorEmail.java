@@ -1,4 +1,4 @@
-package solid.d.mas_ejemplos.notificaciones_pedidos.mal;
+package notificaciones_pedidos.mal;
 
 public class NotificadorEmail {
     private String servidorSmtp;

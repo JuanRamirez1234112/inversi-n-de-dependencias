@@ -1,4 +1,4 @@
-package solid.d.mas_ejemplos.exportacion_reportes_ventas.mal;
+package exportacion_reportes_ventas.mal;
 
 // ❌ El nivel alto depende directamente del formato PDF
 public class GeneradorReporte {

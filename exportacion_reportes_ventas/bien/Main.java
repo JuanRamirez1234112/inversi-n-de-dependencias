@@ -1,4 +1,4 @@
-package solid.d.mas_ejemplos.exportacion_reportes_ventas.bien;
+package exportacion_reportes_ventas.bien;
 
 public class main {
     public static void main(String[] args) {

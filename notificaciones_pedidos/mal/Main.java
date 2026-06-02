@@ -1,4 +1,4 @@
-package solid.d.mas_ejemplos.notificaciones_pedidos.mal;
+package notificaciones_pedidos.mal;
 
 public class main {
     public static void main(String[] args) {

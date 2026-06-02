@@ -1,4 +1,4 @@
-package solid.d.mas_ejemplos.exportacion_reportes_ventas.bien;
+package exportacion_reportes_ventas.bien;
 
 public class ExportadorPDF implements Exportador {
     @Override

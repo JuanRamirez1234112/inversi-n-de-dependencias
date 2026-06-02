@@ -1,4 +1,4 @@
-package solid.d.mas_ejemplos.notificaciones_pedidos.bien;
+package notificaciones_pedidos.bien;
 
 public class NotificadorSMS implements Notificador {
     private String proveedorApi;
